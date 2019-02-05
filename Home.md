@@ -10,7 +10,10 @@ Doe er je voordeel mee! ;-)
 * [[Stel vragen]]
 * [[Vraag altijd "waarom"]]
 * [[Wees professioneel in je e-mail communicatie]]
-* [[Alle deadlines zijn optioneel]]
+* Inlevermomenten
+  * [[Alle deadlines zijn optioneel]]
+  * [[Lees je e-mail de dag nadat je iets instuurt]]
+
 
 ## Veel gegeven review-commentaar
 
