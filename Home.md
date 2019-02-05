@@ -24,6 +24,7 @@ Doe er je voordeel mee! :wink:
 * [[Er staan binaries in het archief]]
 * [[Je code is gedownload van internet]]
 * [[Rule of three]]
+* [[Jullie gebruiken tabs en spaties door elkaar]]
 
 ### Design
 * [[De diagrammen zijn niet consistent]]
