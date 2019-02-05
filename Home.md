@@ -7,6 +7,8 @@ Hieronder vind je een verzameling tips, en veelgegeven reviewcommentaar. Voor on
 Doe er je voordeel mee! ;-)
 
 ## Tips
+* [[Stel vragen]]
+* [[Vraag altijd "waarom"]]
 
 ## Veel gegeven review-commentaar
 
