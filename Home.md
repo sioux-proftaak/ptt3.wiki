@@ -4,7 +4,7 @@ Wij van Sioux begeleiden nu al een aantal jaar de T3 proftaak. Daarbij zien we v
 
 Hieronder vind je een verzameling tips, en veelgegeven reviewcommentaar. Voor ons, om naar te verwijzen tijdens reviews (dat scheelt ons weer wat typewerk), en voor jullie. Om alvast door te lezen, zodat je niet dezelfde fouten maakt als je voorgangers.
 
-Doe er je voordeel mee! ;-)
+Doe er je voordeel mee! :wink: 
 
 ## Tips
 * [[Stel vragen]]
