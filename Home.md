@@ -20,9 +20,12 @@ Doe er je voordeel mee! ;-)
 ### Code
 * [[Het bouwt niet]]
 * [[Commentaar gebruik]]
-
+* [[Er staan binaries in het archief]]
+* [[Je code is gedownload van internet]]
+* [[Rule of three]]
 
 ### Design
 * [[De diagrammen zijn niet consistent]]
 * [[De diagrammen zijn te groot]]
 * [[Er zijn geen/te weinig sequence en state diagrammen]]
+* [[Het versienummer ontbreekt]]
