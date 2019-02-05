@@ -10,6 +10,7 @@ Doe er je voordeel mee! ;-)
 * [[Stel vragen]]
 * [[Vraag altijd "waarom"]]
 * [[Wees professioneel in je e-mail communicatie]]
+* [[Alle deadlines zijn optioneel]]
 
 ## Veel gegeven review-commentaar
 
