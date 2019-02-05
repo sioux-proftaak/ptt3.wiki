@@ -13,6 +13,7 @@ Doe er je voordeel mee! :wink:
 * Inlevermomenten
   * [[Alle deadlines zijn optioneel]]
   * [[Lees je e-mail de dag nadat je iets instuurt]]
+* [[Feedback krijgen op je inzending]]
 
 
 ## Veel gegeven review-commentaar
