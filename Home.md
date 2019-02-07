@@ -9,7 +9,7 @@ Doe er je voordeel mee! :wink:
 ## Tips
 * [[Stel vragen]]
 * [[Vraag altijd "waarom"]]
-* [[Wees professioneel in je e-mail communicatie]]
+* [[Wees professioneel]]
 * Inlevermomenten
   * [[Alle deadlines zijn optioneel]]
   * [[Lees je e-mail de dag nadat je iets instuurt]]
