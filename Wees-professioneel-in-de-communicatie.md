@@ -26,5 +26,13 @@ Zie ook
 * [[Wij zijn druk]]
 * [[Reviewen is duur]]
 * [[Alle deadlines zijn optioneel]]
-* [Zorg voor een versienummer op documenten (en code)](Het versienummer ontbreekt)
+* [[Het versienummer ontbreekt]]
+
+## Hoe moet het niet?
+
+* Ik had ooit een groepje dat er tijdens de pitch uitzag alsof ze meer tijd doorbrachten aan de bar van het ESC dan achter het toetsenbord. Da's niet een indruk die je op je klant wilt achterlaten. Gelukkig hebben ze dat later in de proftaak weer goedgemaakt :wink:
+* Sommige groepjes sturen hun design-document op als google-docs document. Niks mis mee (hoewel, zie [[Het versienummer ontbreekt]]), maar dat betekent wel dat we de document geschiedenis kunnen zien, en de gebruikersnaam van de auteur. Een van de auteurs was een meneer "Onderdeur". Hmm..
+* Stuur ons liever geen "interne" documenten waarin je elkaar ongezouten feedback geeft
+* Soms ontvang ik een mail met als subject "Alle code die we moesten opleveren voor project <naam van het project>", maar verder geen enkele begeleidende tekst. Jammer.
+
 
