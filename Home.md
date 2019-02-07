@@ -15,6 +15,13 @@ Doe er je voordeel mee! :wink:
   * [[Lees je e-mail de dag nadat je iets instuurt]]
 * [[Feedback krijgen op je inzending]]
 
+* [[De planning (volgens ons)]]
+
+## Doel van de opdrachten (volgens ons)
+
+* [[Communicatie Demo]]
+* [[Design]]
+* [[Eindoplevering]]
 
 ## Veel gegeven review-commentaar
 
