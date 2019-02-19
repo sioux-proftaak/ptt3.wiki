@@ -32,7 +32,7 @@ Doe er je voordeel mee! :wink:
 * [[Je code is gedownload van internet]]
 * [[Rule of three]]
 * [[Jullie gebruiken tabs en spaties door elkaar]]
-* ``read()`` en ``write()`` mogen minder bytes verwerken dan je vraagt/geeft
+* [``read()`` en ``write()`` mogen minder bytes verwerken dan je vraagt/geeft](gedeeltelijke-read-write)
 
 ### Design
 * [[De diagrammen zijn niet consistent]]
