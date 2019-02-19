@@ -6,7 +6,7 @@ Afgelopen keren bleek er nogal eens verschil te zijn tussen de planning die wij 
 | 6       | 19 mrt    | Debug workshop						   | Fontys |
 | 8       | 2 apr     | Skeleton demo + klantbezoek             		   | Fontys |
 | 9       | 9 apr     | Insturen van de skeleton code voor feedback volgende week  | -      |
-| 10      | 16 apr    | Whiteboard design sessie				   | Fontys |
+| 10      | 16 apr    | Whiteboard design sessie + feedback skeleton code          | Fontys |
 | 12      | 7 mei     | Insturen van jullie designs voor feedback volgende week    | -      |
 | 13      | 14 mei    | Test workshop + feedback op jullie design		   | Fontys |
 | 13      | 14 mei    | Insturen van code voor de review sessie volgende week      | -      |
