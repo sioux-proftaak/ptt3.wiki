@@ -10,7 +10,7 @@ Mensen (en dus wij ook) zullen je beoordelen op bijna alles wat we van jullie zi
 
 Soms gebeurt het dat iemand een design opstuurt, met een keurig mailtje daarbij, dat netjes ondertekend is met de naam van de afzender. Maar dan staat er niet in van welk groepje hij is, of aan welk project hij werkt. Met een beetje geluk staat dat wel op de voorpagina van het design, maar soms ook niet. Dan moet ik nog verder zoeken.
 
-Na de brainstormsessie bij ons op kantoor, hebben jullie allemaal een pitch gedaan. Op dat moment staat in mijn aantekeningen welk groepje aan welk project werkt, maar ik weet het nog niet van buiten. Ik heb heel veel nieuwe gezichten gezien. Sommige heb ik onthouden, maar de meeste niet. Jullie namen ben ik zeker weer vergeten.
+Na de brainstormsessie bij ons op kantoor, hebben jullie allemaal een pitch gedaan. Op dat moment staat in mijn aantekeningen welk groepje aan welk project werkt, maar ik weet het nog niet van buiten. Ik heb heel veel nieuwe gezichten gezien. Sommige heb ik onthouden, maar de meeste niet. Jullie namen ben ik vrijwel zeker weer vergeten.
 
 Dus, als je ons een e-mail stuurt, zet er dan in
 * Wie je bent
@@ -18,7 +18,8 @@ Dus, als je ons een e-mail stuurt, zet er dan in
 * Eventueel welke rol je hebt
 * Welk project jullie doen
 * Wat je van ons verwacht
-* Tip: Zet je groepsgenoten op de CC. Sommige groepen wijzen een projectleider aan die met ons moet communiceren. Alleen doet die dat soms niet, en dan krijgt de hele groep geen feedback, en dat is jammer. Als je afspreekt dat iedereen op de CC staat, dan merk je dat je projectleider de mail nog niet verstuurd heeft, en kun je hem daarop aanspreken. Plus, als wij reply-en, heeft gelijk iedereen het antwoord.
+
+Tip: Zet je groepsgenoten op de CC. Sommige groepen wijzen een projectleider aan die met ons moet communiceren. Alleen doet die dat soms niet, en dan krijgt de hele groep geen feedback, en dat is jammer. Als je afspreekt dat iedereen op de CC staat, dan merk je dat je projectleider de mail nog niet verstuurd heeft, en kun je hem daarop aanspreken. Plus, als wij reply-en, heeft gelijk iedereen het antwoord.
 
 ### Ga respectvol om met onze tijd
 
@@ -31,7 +32,7 @@ Zie ook
 ## Hoe moet het niet?
 
 * Ik had ooit een groepje dat er tijdens de pitch uitzag alsof ze meer tijd doorbrachten aan de bar van het ESC dan achter het toetsenbord. Da's niet een indruk die je op je klant wilt achterlaten. Gelukkig hebben ze dat later in de proftaak weer goedgemaakt :wink:
-* Sommige groepjes sturen hun design-document op als google-docs document. Niks mis mee (hoewel, zie [[Het versienummer ontbreekt]]), maar dat betekent wel dat we de document geschiedenis kunnen zien, en de gebruikersnaam van de auteur. Een van de auteurs was een meneer "Onderdeur". Hmm..
+* Sommige groepjes sturen hun design-document op als google-docs document. Niks mis mee (hoewel, zie [[Het versienummer ontbreekt]]), maar dat betekent wel dat we de document geschiedenis kunnen zien, en de gebruikersnaam van de auteur. Een van de auteurs was ene meneer "Onderdeur". Hmm..
 * Stuur ons liever geen "interne" documenten waarin je elkaar ongezouten feedback geeft
 * Soms ontvang ik een mail met als subject "Alle code die we moesten opleveren voor project <naam van het project>", maar verder geen enkele begeleidende tekst. Jammer.
 
