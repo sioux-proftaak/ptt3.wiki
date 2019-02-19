@@ -5,6 +5,7 @@ Afgelopen keren bleek er nogal eens verschil te zijn tussen de planning die wij 
 | 4       | Wo 27 feb | Introductie Sioux, brainstormen, sales pitch   	       	   | Sioux  |
 | 6       | 19 mrt    | Debug workshop						   | Fontys |
 | 8       | 2 apr     | Skeleton demo + klantbezoek             		   | Fontys |
+| 9       | 9 apr     | Insturen van de skeleton code voor feedback volgende week  | -      |
 | 10      | 16 apr    | Whiteboard design sessie				   | Fontys |
 | 12      | 7 mei     | Insturen van jullie designs voor feedback volgende week    | -      |
 | 13      | 14 mei    | Test workshop + feedback op jullie design		   | Fontys |
