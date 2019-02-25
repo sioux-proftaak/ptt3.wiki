@@ -26,7 +26,7 @@ De bedoeling is om deze functies later te gebruiken in je echte product. Zorg du
 
 * Kijk of het lukt om een lege string te versturen. Wat ontvang je aan de andere kant?
 * Kijk of het lukt om een hele grote string (zeg 100 kilobyte) te versturen. Komt hij goed aan? Waarom wel/niet?
-* Je code moet draaien op alle systemen die je gebruikt, en er moeten functies zijn voor alle protocollen die je gebruikt.
+* Je code moet draaien op alle systemen die je gebruikt, en er moeten functies zijn voor alle protocollen (serieel, TCP/IP, ...) die je gebruikt.
 
 Waarschijnlijk zul je, om zover te komen, een aantal experimenten doen en prototypes schrijven. Maar de bedoeling is dus dat het eindresultaat bruikbaar is in je echte product.
 
