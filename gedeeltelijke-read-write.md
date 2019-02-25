@@ -1,0 +1,7 @@
+In communicerende code gebruik je vaak functies zoals `read()` en `write()`. Aan dat soort functies geef je een array, en zeg je hoe lang het array is. `read()` zal proberen het array te vullen met gelezen data, `write()` zal proberen de gegeven dat a weg te schrijven.
+
+Zowel `read()` als `write()` retourneren hoeveel bytes ze verwerkt hebben. Het is normaal dat ze minder bytes verwerken dan je ze vraagt/geeft. Controleer daar dus op, en als inderdaad niet alle bytes verwerkt zijn, roep `read()`/`write()` dan nog een keer aan voor de resterende bytes.
+
+Besteed ook aandacht aan de error-codes die je volgens de manual page kunt ontvangen. Sommige zijn "echte" fouten (vaak bugs in je programma), maar bij sommige (zoals bijvoorbeeld `EAGAIN` of `EINTR`) moet je domweg dezelfde call nog eens proberen. In het geval van non-blocking communicatie (handig als je maar 1 thread hebt), geeft de `EWOULDBLOCK` error aan dat je het later nog eens moet proberen.
+
+Bedenk je dat bytes die tegelijk verstuurd zijn, niet altijd tegelijk aankomen. Verzin dus een mechanisme om te bepalen of je echt alle bytes hebt. Hoe herken je het begin van een bericht? Hoe het eind? Dat wordt extra belangrijk als de "andere kant" meerdere berichten kort achter elkaar verstuurt. Voor je het weet krijg je met 1 `read()` opdracht anderhalf bericht binnen.
