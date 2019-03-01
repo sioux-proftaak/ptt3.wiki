@@ -1,3 +1,7 @@
+Deze pagina is nog "klad"
+
+
+
 
     Controleer of je design ook echt goed gaat werken
         Maak wat meer scenario's (use-cases), en schrijf uit (met je team, op een whiteboard) welke berichten tussen welke classes, welke statemachines, etc, worden uitgewisseld om dat scenario te realiseren.
