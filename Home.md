@@ -14,8 +14,9 @@ Doe er je voordeel mee! :wink:
   * [[Alle deadlines zijn optioneel]]
   * [[Lees je e-mail de dag nadat je iets instuurt]]
 * [[Feedback krijgen op je inzending]]
-
 * [[De planning (volgens ons)]]
+* [[Maak libraries]]
+* [[Maak (automatische) tests]]
 
 ## Doel van de opdrachten (volgens ons)
 
