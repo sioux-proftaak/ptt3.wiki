@@ -14,7 +14,7 @@ Gedeelde h-files zet je in een `inc` of `include` directory. Overal waar je die 
 
 Gecompileerde cpp-files kun je samenvoegen in een statische library (een `*.a` file). Dynamische libraries zijn ook mogelijk, maar die zijn wat moeilijker in het gebruik. Om zon' `*.a` file te maken, voeg je al je `*.o` files samen met het `ar` commando. `ar` is een soort zip, behalve dan dat het files genereert die de compiler begrijpt. Zie [hier](../blob/master/library/src/Makefile) voor een voorbeeld. 
 
-Om dan de library te gebruiken, moet je tegen de linker met de `-L` vlag zeggen waar die staat, en daarna met de `-l` vlag dat hij ermee moet linken. Let hierbij op de naamgeving: Namen van libraries zijn altijd van de vorm `libiets.a`, en als je er dan mee wilt linken gebruik je `-l iets`, dus zonder de `lib`, en zonder de `.a`.
+Om dan de library te gebruiken, moet je tegen de linker met de `-L` vlag zeggen waar die staat, en daarna met de `-l` vlag dat hij ermee moet linken. Let hierbij op de naamgeving: Namen van libraries zijn altijd van de vorm `libiets.a`, en als je er dan mee wilt linken gebruik je `-l iets`, dus zonder de `lib`, en zonder de `.a`. Zie [hier](../blob/master/application/Makefile) voor een voorbeeld. 
 
 De volgorde waarop je dingen aan de linker geeft, is belangrijk. de `-l` aanwijzingen staan altijd achter de `.o` files. Als je een library "a" hebt die een andere library "b" nodig heeft, dan zet je b achter a, dus `-la -lb`.
 
