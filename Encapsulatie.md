@@ -14,4 +14,4 @@ In talen als java en C# hebben we geen onderscheid tussen `source` en `header` f
 
 ## Encapsulatie in libraries
 
-Encapsulatie kun je ook doen op [library-niveau](Maak libraries). Libraries hebben typisch een `inc` of `include` directory met daar in alle (public) h-files die anderen mogen gebruiken. Daarnaast is er vaak ook nog een `source` of `src` directory met daarin cpp-files, en h-files die alleen binnen de library gebruikt mogen worden. Zo'n h-file in een `src` directory komt overeen met de "package scope" in Java, of het "internal" keyword in C#
+Encapsulatie kun je ook doen op [library-niveau](Maak-libraries). Libraries hebben typisch een `inc` of `include` directory met daar in alle (public) h-files die anderen mogen gebruiken. Daarnaast is er vaak ook nog een `source` of `src` directory met daarin cpp-files, en h-files die alleen binnen de library gebruikt mogen worden. Zo'n h-file in een `src` directory komt overeen met de "package scope" in Java, of het "internal" keyword in C#
