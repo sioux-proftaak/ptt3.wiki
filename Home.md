@@ -34,6 +34,7 @@ Doe er je voordeel mee! :wink:
 * [[Rule of three]]
 * [[Jullie gebruiken tabs en spaties door elkaar]]
 * [``read()`` en ``write()`` mogen minder bytes verwerken dan je vraagt/geeft](gedeeltelijke-read-write)
+* [[Gebruik geen .. in #includes]]
 
 ### Design
 * [[De diagrammen zijn niet consistent]]
