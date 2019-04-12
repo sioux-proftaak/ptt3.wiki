@@ -35,6 +35,7 @@ Doe er je voordeel mee! :wink:
 * [[Jullie gebruiken tabs en spaties door elkaar]]
 * [``read()`` en ``write()`` mogen minder bytes verwerken dan je vraagt/geeft](gedeeltelijke-read-write)
 * [[Gebruik geen .. in #includes]]
+* [Gebruik in je header-files liever ``#pragma once`` dan ``#ifdef``'s](pragma-once)
 
 ### Design
 * [[De diagrammen zijn niet consistent]]
