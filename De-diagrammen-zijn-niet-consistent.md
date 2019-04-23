@@ -8,6 +8,6 @@
 * Als in een sequence diagram een object van type A een bericht ontvangt, dan heeft in het klasse diagram klasse A een methode met die naam
 * Van elk state diagram is duidelijk bij welke klasse die hoort
   * Voor elk event in het state diagram heeft de betreffende klasse een methode (eventueel private)
-  * Voor elke actie (of elk bericht dat verstuurd wordt, is er een methode
+  * Voor elke actie (of elk bericht dat verstuurd wordt), is er een methode
     * In de betreffende klasse (voor acties)
     * In de ontvangende klasse (voor berichten aan andere klasses). In dit geval hebben de twee klasses ook een relatie
