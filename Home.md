@@ -43,3 +43,4 @@ Doe er je voordeel mee! :wink:
 * [[De diagrammen zijn te groot]]
 * [[Er zijn geen/te weinig sequence en state diagrammen]]
 * [[Het versienummer ontbreekt]]
+* [[Je diagram bevat teveel informatie]]
