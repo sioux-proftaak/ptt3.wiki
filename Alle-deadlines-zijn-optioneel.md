@@ -4,4 +4,4 @@ Inlevermomenten zijn altijd een week voordat we elkaar zien. Met name bij vragen
 
 Het is wel zo dat als je de deadline mist, je waarschijnlijk de week daarna nog geen feedback hebt. De inzendingen van de groepen die wel op tijd waren gaan dan voor.
 
-Zie ook: [[Lees je e-mail de dag nadat je iets instuurt]]
+Zie ook: [[Lees je email de dag nadat je iets instuurt]]
