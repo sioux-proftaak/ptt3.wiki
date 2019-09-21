@@ -5,8 +5,8 @@ Op contactdagen hebben wij steeds van 13.15 tot 17.00 voor jullie gereserveerd. 
 | Lesweek | Datum     | Wat                                                        | Waar   |
 |---------|-----------|------------------------------------------------------------|--------|
 | 4       | 23 sep    | Introductie Sioux, brainstormen, sales pitch   	       	   | Sioux  |
-| 6       | 7 okt     | Debug workshop						   | Fontys |
-| 8       | 28 okt    | Skeleton demo + klantbezoek             		   | Fontys |
+| 7       | 21 okt    | Debug workshop						   | Fontys |
+| 9       | 4 nov     | Skeleton demo + klantbezoek             		   | Fontys |
 | 9       | 4 nov     | Insturen van de skeleton code voor feedback volgende week  | -      |
 | 10      | 11 nov    | Whiteboard design sessie + feedback skeleton code          | Fontys |
 | 12      | 25 nov    | Insturen van jullie designs voor feedback volgende week    | -      |
