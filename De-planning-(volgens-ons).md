@@ -16,7 +16,7 @@ Op contactdagen hebben wij steeds van 13.15 tot 17.00 voor jullie gereserveerd. 
 | 16      | 6 jan     | Vragenuurtje: discussie of hulp bij van alles en nog wat.  | Fontys |
 | 16      | 6 jan     | Insturen van code voor de review sessie volgende week      | -      |
 | 17      | 13 jan    | Optionele code review sessie				   | Fontys |
-| 18      | di 21 jan | Presentaties en einddemo's bij Fontys,                     | Fontys |
-| 18      | di 21 jan | Borrel met de Sioux prijsuitreiking bij Sioux.             | Sioux  |
+| 18      | 20 jan    | Presentaties en einddemo's bij Fontys,                     | Fontys |
+| 18      | 20 jan    | Borrel met de Sioux prijsuitreiking bij Sioux.             | Sioux  |
 
 Voor de inlevermomenten: Zie ook [[Alle deadlines zijn optioneel]]
