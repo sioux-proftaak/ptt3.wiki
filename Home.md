@@ -29,6 +29,7 @@ Doe er je voordeel mee! :wink:
 ### Code
 * [[Het bouwt niet]]
 * [[Commentaar gebruik]]
+* [[Be careful with errors and exceptions]]
 * [[Er staan binaries in het archief]]
 * [[Je code is gedownload van internet]]
 * [[Rule of three]]
