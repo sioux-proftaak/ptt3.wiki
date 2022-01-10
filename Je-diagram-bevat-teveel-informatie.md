@@ -4,7 +4,7 @@ Dingen om op te letten
 
 Vraag je af wat je met je diagram wil zeggen, wat je wil dat de lezer van je diagram onthoudt. Alles wat niet bijdraagt aan die boodschap, kun je weglaten. Ik ben dus altijd fan van zo klein mogelijke diagrammen.
 
-Jullie voorgangers hebben eens gezegd dat jullie leraren juist willen dat je heel veel detail in je diagrammen stopt. Ze wisten alleen niet waarom jullie zoveel detail in je diagrammen moeten zetten. [Vraag dus altijd "waarom"](Vraag-altijd-"waarom").
+Jullie voorgangers hebben eens gezegd dat jullie leraren juist willen dat je heel veel detail in je diagrammen stopt. Ze wisten alleen niet waarom jullie zoveel detail in je diagrammen moeten zetten. [Vraag dus altijd "waarom"](Always-ask-"why").
 
 Natuurlijk moet je wel zorgen dat je voldoende details in je diagrammen hebt. Zie bijvoorbeeld ook
 * [[De diagrammen zijn niet consistent]]

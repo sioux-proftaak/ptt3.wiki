@@ -8,7 +8,7 @@ Doe er je voordeel mee! :wink:
 
 ## Tips
 * [[Ask questions]]
-* [[Vraag altijd "waarom"]]
+* [[Always ask "why"]]
 * [[Wees professioneel in de communicatie]]
 * Inlevermomenten
   * [[Alle deadlines zijn optioneel]]

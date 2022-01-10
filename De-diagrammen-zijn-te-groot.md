@@ -12,7 +12,7 @@ Op je vraag hoe je dat nu moet doen:
   - Jullie voorgangers hebben eens gezegd dat jullie
     leraren juist willen dat je heel veel detail in je diagrammen
     stopt. Ze wisten alleen niet _waarom_
-    jullie zoveel detail in je diagrammen moeten zetten. Zie dus [[Vraag altijd "waarom"]].
+    jullie zoveel detail in je diagrammen moeten zetten. Zie dus [[Always ask "why"]].
 - Zet je lifelines dichter bij elkaar. Zorg wel dat ze elkaar niet raken.
 - Als je de lifelines dichter bij elkaar hebt gezet, kan het gebeuren
   dat de tekst op de messages (de pijlen tussen de lifelines) zo lang
