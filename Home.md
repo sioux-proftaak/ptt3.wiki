@@ -7,7 +7,7 @@ Hieronder vind je een verzameling tips, en veelgegeven reviewcommentaar. Voor on
 Doe er je voordeel mee! :wink: 
 
 ## Tips
-* [[Stel vragen]]
+* [[Ask questions]]
 * [[Vraag altijd "waarom"]]
 * [[Wees professioneel in de communicatie]]
 * Inlevermomenten
@@ -28,7 +28,7 @@ Doe er je voordeel mee! :wink:
 
 ### Code
 * [[Het bouwt niet]]
-* [[Commentaar gebruik]]
+* [[Comment usage]]
 * [[Be careful with errors and exceptions]]
 * [[Er staan binaries in het archief]]
 * [[Je code is gedownload van internet]]

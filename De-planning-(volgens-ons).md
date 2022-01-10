@@ -1,6 +1,6 @@
 Afgelopen keren bleek er nogal eens verschil te zijn tussen de planning die wij krijgen, en die die jullie hadden. Hieronder dus de planning zoals wij die hebben. Mocht die niet kloppen, laat het ons dan a.u.b. weten.
 
-Op contactdagen hebben wij steeds van 13.15 tot 17.00 voor jullie gereserveerd. We zien vaak studenten al eerder vertrekken, maar dat hoeft dus niet. Je kunt ook blijven hangen en nog wat [vragen stellen](Stel-vragen).
+Op contactdagen hebben wij steeds van 13.15 tot 17.00 voor jullie gereserveerd. We zien vaak studenten al eerder vertrekken, maar dat hoeft dus niet. Je kunt ook blijven hangen en nog wat [vragen stellen](Ask-questions).
 
 | Lesweek | Datum     | Wat                                                        | Waar   |
 |---------|-----------|------------------------------------------------------------|--------|
