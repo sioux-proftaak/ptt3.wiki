@@ -13,7 +13,7 @@ Doe er je voordeel mee! :wink:
 * Inlevermomenten
   * [[Alle deadlines zijn optioneel]]
   * [[Lees je email de dag nadat je iets instuurt]]
-* [[Feedback krijgen op je inzending]]
+* [[Receiving feedback on your submission]]
 * [[De planning (volgens ons)]]
 * [[Maak libraries]]
 * [[Maak (automatische) tests]]
@@ -30,7 +30,7 @@ Doe er je voordeel mee! :wink:
 * [[Het bouwt niet]]
 * [[Comment usage]]
 * [[Be careful with errors and exceptions]]
-* [[Er staan binaries in het archief]]
+* [[There are binaries in your archive]]
 * [[Je code is gedownload van internet]]
 * [[Rule of three]]
 * [[Jullie gebruiken tabs en spaties door elkaar]]

@@ -1,3 +1,0 @@
-Zorg dat je archief (en de zip-files die je ons stuurt) alleen code bevatten, en geen files die door een compiler worden gegenereerd. Dus geen *.o, *.a of executable files.
-
-Dat soort files maken je zip-file vaak onnodig groot. Vaak blijven dergelijk zip-files hangen in ons spamfilter, en ze zijn nergens voor nodig. Als iemand jullie code heeft, hoeven ze maar `make` te typen, en er worden verse executables en libraries gegenereerd. Toch? ;-)
