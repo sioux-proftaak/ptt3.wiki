@@ -28,6 +28,7 @@ Doe er je voordeel mee! :wink:
 
 ### Code
 * [[Het bouwt niet]]
+* [[There are warnings]]
 * [[Comment usage]]
 * [[Be careful with errors and exceptions]]
 * [[There are binaries in your archive]]
