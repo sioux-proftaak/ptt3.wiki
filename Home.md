@@ -32,6 +32,7 @@ Doe er je voordeel mee! :wink:
 * [[Comment usage]]
 * [[Be careful with errors and exceptions]]
 * [[There are binaries in your archive]]
+* [[Your archive uses files on your personal laptop]]
 * [[Je code is gedownload van internet]]
 * [[Rule of three]]
 * [[Jullie gebruiken tabs en spaties door elkaar]]
