@@ -1,22 +1,15 @@
-# Welkom!
+# Welcome!
 
-Wij van Sioux begeleiden nu al een aantal jaar de T3 proftaak. Daarbij zien we vaak dezelfde vragen/problemen terugkomen, en geven we vaak aan alle groepjes soortgelijke feedback.
+We from Sioux have been coaching the industry project for quite some time. Often, we see the same questions/problems reoccurring, resulting us in providing similar tips/feedback to different groups.
 
-Hieronder vind je een verzameling tips, en veelgegeven reviewcommentaar. Voor ons, om naar te verwijzen tijdens reviews (dat scheelt ons weer wat typewerk), en voor jullie. Om alvast door te lezen, zodat je niet dezelfde fouten maakt als je voorgangers.
+Below, you'll find a collection of tips and review comments we often give. They are for us to refer to during reviews (that saves us some typing), and for you. To read ahead of time, to make sure you are not making the same mistakes as your predecessors.
 
-Doe er je voordeel mee! :wink: 
+Use them to your advantage! :wink: 
 
 ## Tips
-* [[Ask questions]]
 * [[Always ask "why"]]
-* [[Wees professioneel in de communicatie]]
-* Inlevermomenten
-  * [[Alle deadlines zijn optioneel]]
-  * [[Lees je email de dag nadat je iets instuurt]]
+* [[All deadlines are optional]]
 * [[Receiving feedback on your submission]]
-* [[De planning (volgens ons)]]
-* [[Maak libraries]]
-* [[Maak (automatische) tests]]
 
 ## Doel van de opdrachten (volgens ons)
 
@@ -34,7 +27,6 @@ Doe er je voordeel mee! :wink:
 * [[There are binaries in your archive]]
 * [[Your archive uses files on your personal laptop]]
 * [[Avoid using typedef]]
-* [[Je code is gedownload van internet]]
 * [[Rule of three]]
 * [[Jullie gebruiken tabs en spaties door elkaar]]
 * [``read()`` en ``write()`` mogen minder bytes verwerken dan je vraagt/geeft](gedeeltelijke-read-write)
