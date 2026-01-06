@@ -33,6 +33,7 @@ Use them to your advantage! :wink:
 * [[Gebruik geen .. in #includes]]
 * [Gebruik in je header-files liever ``#pragma once`` dan ``#ifdef``'s](pragma-once)
 * [[Let op het gebruik van static in headerfiles]]
+* [[Prefix member variables with m_]]
 
 ### Design
 * [[De diagrammen zijn niet consistent]]
