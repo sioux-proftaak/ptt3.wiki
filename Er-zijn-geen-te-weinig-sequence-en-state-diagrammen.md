@@ -1,1 +1,0 @@
-[De bedoeling van het design](https://github.com/kees-jan/ptt3/wiki/Design#waarom-een-design) is om zo vroeg mogelijk in het ontwikkelproces fouten te vinden. Dat betekent dat je niet alleen vast moet leggen welke klassen er zijn, maar ook hoe die met elkaar gaan samenwerken. Om dat te doen heb je sequence en state diagrammen nodig.

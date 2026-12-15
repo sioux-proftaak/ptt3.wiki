@@ -1,4 +1,4 @@
-Comments, especially in older codebases, often tend to be wrong. They weren't always wrong, mind you, but the code changed, and the comments weren't updated. Or the code got copy-paste-modified (a problem in its own), and the comments weren't updated. Hence, I'm not a big fan of comments. As a general rule, you should first try to write your code as clear as possible, and only use a comment as a last resort. In a way, a comment is an admission from the programmer, that he couldn't write any clearer code. Don't feel bad. It happens ;-)
+Comments, especially in older codebases, often tend to be wrong. They weren't always wrong, mind you, but the code changed, and the comments weren't updated. Or the code got copy-paste-modified (a problem in its own), and the comments weren't updated. Hence, I'm not a big fan of comments. As a general rule, you should first try to write your code as clear as possible, and only use a comment as a last resort. In a way, a comment is an admission from the programmer, that he couldn't write any clearer code. Don't feel bad. It happens :wink:
 
 Usually, comments describe one of three things:
 
@@ -7,7 +7,7 @@ Usually, comments describe one of three things:
   This usually means you need to add a function to do that particular thing, turning the "what" part into a function name
 * _How_ the code is doing it.
 
-  This us usually done by people not yet familiar with the language. Assume that the people reading your code are familiar with the language, or otherwise are using google or some such to learn it. Code (in general) should not be used for teaching programming ;-)
+  This us usually done by people not yet familiar with the language. Assume that the people reading your code are familiar with the language, or otherwise are using google or some such to learn it. Code (in general) should not be used for teaching programming :wink:
 
 * _Why_ the code is doing it
 

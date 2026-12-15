@@ -1,41 +1,41 @@
-# Een design vs. een design-document
+# A design vs. a design document
 
-We maken onderscheid tussen
-* Het maken van een design (vaak op kladjes, of een whiteboard)
-* Het maken van een design document (met een tekstverwerker en diagrammen die door een tool getekend zijn)
+We distinguish between
+* Making a design (often on scraps of paper or a whiteboard)
+* Making a design document (with a word processor and diagrams drawn with a tool)
 
-Maak bij alle code die je schrijft altijd eerst een design. Als je daar (later) handig in bent, kun je misschien een design in je hoofd maken, maar als je probleem niet heel erg klein is, zul je vaak op zijn minst een of meer diagrammen op kladpapier maken. Of je daarna de tijd en de moeite neemt om ook nog een design-document te maken, hangt van de situatie af. Misschien is er een klant, of een projectleider, die erom vraagt. Misschien waren sommige teamgenoten niet betrokken bij het maken van het design, en snappen ze de klad-tekeningen niet. Misschien ook heb je een project dat lang loopt, en heb je het document nodig om nieuwe teamgenoten in te werken.
+Always start with a design for any code you write. Once you've got the hang of it, you might be able to make a design in your head, but unless the problem is really small, you'll often draw at least one diagram on scrap paper. Whether you then take the time and effort to make a design document depends on the situation. Maybe a customer or project lead asks for one. Maybe some teammates weren't involved in making the design and can't make sense of the rough sketches. Or maybe you have a long-running project and need the document to bring new teammates up to speed.
 
-# Waarom een design
+# Why make a design?
 
-Je hebt vast al gehoord dat hoe later in het ontwikkelproces je een fout vindt, hoe duurder het is om hem te repareren. Binnen de proftaak zijn fouten die je vindt tijdens de eindoplevering het allerduurst: Je hebt geen kans meer om ze te herstellen, en je punt kan er van afhangen.
+You've probably heard that the later in development you find a mistake, the more expensive it is to fix. In the industry project, mistakes you find during the final delivery are the most expensive of all. You've run out of chances to fix them, and your grade may depend on them.
 
-Ietsje minder duur zijn de fouten die je vindt tijdens het (handmatig) testen. Fouten die je vindt tijdens automatische tests of code-reviews zijn al goedkoper. Maar het aller goedkoopst is het natuurlijk om fouten te vinden voor je de code geschreven hebt: Tijdens de design-fase.
+Mistakes you find during (manual) testing are a little cheaper. Mistakes you find in automated tests or code reviews are cheaper still. And of course the cheapest time to find mistakes is in the design phase, before you've written the code.
 
-Om fouten te vinden in je design is het belangrijk dat je design voldoende details bevat. Daarna stel je je de vraag hoe bijvoorbeeld een klasse gaat werken. Welke berichten krijgt hij binnen? Wat moet hij dan doen? Welke informatie heeft hij dan nodig? Waar komt die informatie vandaan?
+To find mistakes in your design, it needs to have enough detail. Then you can ask yourself how, for example, a class will work. What messages does it receive? What does it do then? What information does it need? Where does that information come from?
 
-Om dat soort vragen te beantwoorden, begin je met het uitwerken van de scenarios (use-cases) die voor jouw systeem belangrijk zijn. Daarna ga je (misschien in je hoofd) "naspelen" wat er dadelijk in het echt gaat gebeuren. Als het echt ingewikkeld wordt, ga je sequence diagrammen of andere tekeningen maken om voor jezelf duidelijk te krijgen hoe je systeem gaat werken. Je zult merken dat dat misschien in het begin nog wat moeizaam gaat, maar al oefenend word je er steeds beter in. En al doende "groeit" je design, omdat je steeds meer detail toevoegt.
+To answer questions like these, start by working out the scenarios (use cases) that matter for your system. Then "act out" what will actually happen (maybe in your head). If it gets really complicated, draw sequence diagrams or other pictures to get a clear idea of how your system will work. You may find it a bit tricky at first, but you'll get better with practice. And as you go, your design "grows" as you add more and more detail.
 
-Belangrijk is dus dat je design voldoende details bevat. Verder moeten alle diagrammen consistent zijn, en er moet voldoende informatie zijn over het _gedrag_ van het systeem. Dat betekent sequence- en state-diagrammen.
+So make sure your design has enough detail, that all the diagrams are consistent, and that there's enough information about the _behavior_ of the system. That means sequence and state diagrams.
 
-Doel is om te ontdekken of alle interfaces, alle state-transities, goed gekozen zijn. Het is dus niet de bedoeling om alle sequence-diagrammen die je tijdens zo'n sessie misschien tekent in je designdocument te zetten (tenzij het scenario heel interessant is). Het is veel meer de bedoeling dat als ik volgende keer bij jullie kom met een vraag van "wat zou er gebeuren als...", je dan zegt: "ha, daar hebben we aan gedacht, dat gaat prima werken want...". Je wilt binnen je team het vertrouwen hebben dat je geen grote dingen over het hoofd hebt gezien.
+The goal is to find out whether you've chosen the right interfaces and state transitions. You can leave most of the sequence diagrams you draw during a session like this out of your design document (unless the scenario is particularly interesting). What I'm after is that the next time I come by and ask "what would happen if...", you can say "ah, we thought of that. It'll work just fine because...". You want your team to feel confident that you haven't overlooked anything big.
 
-# Meer voordelen van een design
+# More benefits of making a design
 
-Een design helpt je dus om al vroeg in het ontwikkeltraject fouten te vinden. Maar er zijn meer voordelen. Als je met je team het design hebt gemaakt, dan heb je daarna allemaal (als het goed is) een duidelijk beeld van wat je gaat maken. En dat beeld zal ook voor iedereen hetzelfde zijn. (Controleer dat wel voor de zekerheid door elkaar regelmatig te vragen wat je nu echt gaat doen).
+A design helps you find mistakes early in development. But there are other benefits. Once you've made the design with your team, you should all have a clear picture of what you're going to build. And it should be the same picture for everyone. (Check this from time to time by asking each other what you're actually going to do.)
 
-Daarnaast helpt een design met het verdelen van werk. Vaak zien we dat iemand "de server" doet, en iemand anders "de client". Maar je zou bijvoorbeeld ook kunnen afspreken dat iemand klasse A maakt, en iemand anders klasse B. Een van die klasses zou communicatie kunnen zijn. Omdat dan 1 persoon beide zijden van de communicatie implementeert, heb je misschien minder last van communicatieproblemen.
+A design also helps you divide up the work. We often see one person doing "the server" and someone else doing "the client". But you could also agree that one person builds class A and another builds class B. One of those classes could handle communication. Since one person then implements both sides of the communication, you might run into fewer communication problems.
 
-# Het design document
+# The design document
 
-Doel van een design document is niet (per se) om "het design te documenteren". Groepen die dat denken hebben vaak de neiging om 1 groot diagram te maken met daarin alle informatie, en dat in een word-documentje te kwakken. Daarna wordt het "over de muur gegooid", en mag de lezer zelf uitzoeken wat belangrijk is, en wat niet. En omdat zij het design (nog) niet kennen, is dat hard werken. Het is ongeveer hetzelfde als iemand die Nederlands wil leren een woordenboek te geven. Alles staat erin, maar je hebt als lezer (te) weinig houvast over wat nu belangrijk is en wat niet.
+The point of a design document goes beyond "documenting the design". Teams that think that's the whole point often make one big diagram with all the information and plonk it into a Word document. Then they throw it "over the wall" and leave the reader to figure out what matters. And because the reader doesn't know the design (yet), that's hard work. It's a bit like giving someone who wants to learn Dutch a dictionary. Everything's in there, but the reader has very little to go on when deciding what's important.
 
-Probeer je in plaats daarvan voor te stellen dat je een nieuwe teamgenoot moet uitleggen hoe jullie systeem werkt. Dan laat je ook niet meteen het meest gedetailleerde klassediagram zien. Je begint misschien met een overzichtsplaatje van welke componenten er in het systeem zitten. Daarna vertel je iets over welke berichten die componenten uitwisselen, en nog weer later kun je vertellen over de interne werking van je client of je server, of de low-level details van de communicatie.
+Instead, imagine you have to explain to a new teammate how your system works. You wouldn't start by showing them your most detailed class diagram. You might start with a picture showing the components in the system. Then you'd tell them about the messages those components exchange. Later, you can explain the inner workings of your client or server, or the low-level details of communication.
 
-Probeer je design-document ook ongeveer zo op te bouwen. En zorg dan dat je in iedere fase van je verhaal diagrammen hebt die ondersteunen wat je wilt vertellen: Alles wat belangrijk is voor wat je wil zeggen moet erin staan, en alles wat niet belangrijk is mag je weglaten. Een design document (en zeker een enkel diagram in zo'n document) hoeft helemaal niet volledig te zijn. Het is altijd een vereenvoudigde weergave van de werkelijkheid, zodanig dat je de belangrijke dingen benadrukt, en de irrelevante weglaat.
+Try to structure your design document along those lines. At each point in the story, use diagrams that support what you're trying to say. Include everything that matters to that part of the story, and feel free to leave the rest out. A design document (and especially any single diagram in it) doesn't have to be exhaustive. It's always a simplified view of reality that highlights what matters and leaves out what doesn't.
 
-Ik vergelijk een design document altijd met een aflevering van CSI. Duidelijk moet zijn
-* **Wat** je systeem gaat doen (Use-cases, staan vaak al in het requirements document)
-* **Wie** het gaat doen (welke systemen, componenten, klasses zijn er)
-* **Hoe** ze het gaan doen (state- en sequence-diagrammen)
-* **Waarom** ze het gaan doen: Op welke verschillende manieren had je dit probleem kunnen oplossen, en waarom heb je specifiek deze oplossing gekozen?
+I always compare a design document to an episode of CSI. It should make clear
+* **What** your system will do (use cases, often already in the requirements document)
+* **Who** will do it (which systems, components and classes are involved)
+* **How** they'll do it (state and sequence diagrams)
+* **Why** they'll do it that way (what other ways could you have solved this problem, and why did you choose this particular solution?)

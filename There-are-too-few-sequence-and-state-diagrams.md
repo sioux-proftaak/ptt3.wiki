@@ -1,0 +1,1 @@
+[The point of the design](Design#why-make-a-design) is to find mistakes as early as possible in development. That means you not only need to determine which classes there are, but also how they'll work together. For that, you need sequence and state diagrams.

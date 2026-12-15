@@ -1,19 +1,20 @@
-Als je met `#include` een header file include, dan wil je dat eigenlijk alleen maar als die niet al eerder geïnclude is. Er zijn twee technieken om dat te doen: Met `#ifdef`:
+When you use `#include` to include a header file, you really only want to read it if it hasn't already been included. There are two ways to do that. One uses `#ifdef`.
 
     #ifndef MACHINES_H
     #define MACHINES_H
-    
-    // Hier de rest van de headerfile
-    
+
+    // The rest of the header file goes here
+
     #endif
 
-of met `#pragma once`:
+The other uses `#pragma once`.
 
     #pragma once
-    
-    // Hier de rest van de headerfile
 
-Oude compilers ondersteunden geen `#pragma once`, maar gelukkig doen alle compilers die je vandaag de dag zult tegenkomen dat wel. Gelukkig maar, want `#pragma once` heeft flink wat voordelen boven de `#ifdef` constructie:
-* Je hoeft niet een include guard (hier `MACHINES_H`) te verzinnen die uniek moet zijn
-* Je kunt niet de `#endif` vergeten
-* De compiler kan ze sneller verwerken, omdat hij (indien nodig) kan ophouden met de file lezen zodra hij de `#pragma once` ziet, en niet op zoek hoeft naar een `#endif` om te zien of daar misschien nog wat achter staat.
+    // The rest of the header file goes here
+
+Old compilers didn't support `#pragma once`, but luckily all the compilers you're likely to run into today do. Just as well, because `#pragma once` has quite a few advantages over the `#ifdef` approach.
+
+* You don't have to come up with a unique include guard (here, `MACHINES_H`)
+* You can't forget the `#endif`
+* The compiler can process the file faster, because it can stop reading at `#pragma once` if it needs to, without looking for the `#endif` that might be somewhere after it
